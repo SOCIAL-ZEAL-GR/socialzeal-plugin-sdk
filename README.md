@@ -1,0 +1,1 @@
+# socialzeal-plugin-sdk
